@@ -1,0 +1,90 @@
+# README.md
+
+# Placement Tracker
+
+A simple Python-based Placement Tracker project that manages student details and placement-related information using Object-Oriented Programming (OOP) concepts.
+
+## Features
+
+* Add student details
+* Store student profiles
+* Display student information
+* Use constructors
+* Use getter and setter methods
+* Convert student data from a string into an object
+* Manage multiple student profiles
+* Practice Python OOP concepts
+
+## Technologies Used
+
+* Python
+* Object-Oriented Programming (OOP)
+
+## Student Details
+
+The project can store details such as:
+
+* Student ID
+* Student Name
+* Course
+* Attendance
+* Other student-related information
+
+## Example Input
+
+```text
+101,neha,csd,88
+```
+
+## Project Structure
+
+```text
+Placement-Tracker/
+│
+├── main.py
+└── README.md
+```
+
+## How to Run
+
+1. Install Python on your system.
+2. Open the project folder in VS Code.
+3. Open the terminal.
+4. Run:
+
+```bash
+python main.py
+```
+
+5. Enter the student details when prompted.
+
+## Concepts Used
+
+* Classes and Objects
+* Instance Variables
+* Class Variables
+* Constructors
+* Instance Methods
+* Class Methods
+* Getter and Setter Methods
+* Encapsulation
+* String Input
+* Lists
+* Loops
+* Conditional Statements
+
+## Example
+
+```text
+Enter student details: 101,neha,csd,88
+```
+
+The program processes the input and creates a student profile.
+
+## Purpose
+
+The main purpose of this project is to practice Python programming and Object-Oriented Programming concepts by building a simple placement tracking application.
+
+## Author
+
+V Neha Likhita
